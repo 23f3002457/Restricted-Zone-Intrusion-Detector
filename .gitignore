@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+captures/
+
+# Saved camera zones
+config/zones.json
+
+# OS
+.DS_Store
+Thumbs.db
